@@ -15,7 +15,7 @@ about:
       href: https://idlethumbs.social/@dc
     - icon: bluesky
       text: Bluesky
-      href: https://bsky.app/profile/dsammyc.bsky.social
+      href: https://bsky.app/profile/davidconnell.co
 listing:
   contents: portfolio
   id: portfolio
